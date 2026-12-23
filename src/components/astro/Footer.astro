@@ -1,4 +1,5 @@
 ---
+import EmailReveal from "@/components/astro/EmailReveal.astro";
 import { getTranslations } from "@/i18n/translations";
 
 interface Props {
@@ -35,7 +36,7 @@ const creditLinkClass = "text-indigo-300 hover:underline";
 			</div>
 			<div>
 				<h4 class="display-font mb-3.5 text-sm text-white">{t.footer.connect}</h4>
-				<a class={linkClass} href="mailto:contact@nortexdev.com">{t.footer.email}</a>
+				<EmailReveal class={linkClass} label={t.footer.email} />
 				<a class={`${linkClass} cursor-pointer`} data-ctc="@nortex">Discord</a>
 				<a class={linkClass} href="https://github.com/nortex-dev" target="_blank" rel="noreferrer">GitHub</a>
 			</div>

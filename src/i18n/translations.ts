@@ -72,6 +72,7 @@ const en = {
 		titleLines: ["Ready to work", "on your project?"],
 		description: "Reach out on Discord or by email, or join the Light Services community.",
 		copyDiscord: "Copy Discord @nortex",
+		showEmail: "Show email",
 		joinLightServices: "Join Light Services",
 	},
 	footer: {
@@ -164,6 +165,7 @@ const pl: Translations = {
 		titleLines: ["Porozmawiajmy", "o Twoim projekcie."],
 		description: "Napisz do mnie na Discordzie lub mailowo albo dołącz do społeczności Light Services.",
 		copyDiscord: "Skopiuj Discord @nortex",
+		showEmail: "Pokaż e-mail",
 		joinLightServices: "Dołącz do Light Services",
 	},
 	footer: {

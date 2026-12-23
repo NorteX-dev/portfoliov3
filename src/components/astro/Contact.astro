@@ -1,4 +1,5 @@
 ---
+import EmailReveal from "@/components/astro/EmailReveal.astro";
 import { getTranslations } from "@/i18n/translations";
 
 interface Props {
@@ -32,7 +33,7 @@ const lineButton =
 				>
 					{t.contact.copyDiscord}
 				</button>
-				<a class={lineButton} href="mailto:contact@nortexdev.com">contact@nortexdev.com</a>
+				<EmailReveal class={lineButton} label={t.contact.showEmail} />
 				<a class={lineButton} href="https://lightservices.nortexdev.com" target="_blank" rel="noreferrer">
 					{t.contact.joinLightServices} &nearr;
 				</a>

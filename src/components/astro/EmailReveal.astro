@@ -1,0 +1,26 @@
+---
+interface Props {
+	label: string;
+	class?: string;
+}
+
+const { label, class: className } = Astro.props;
+---
+
+<button type="button" class:list={["cursor-pointer", className]} data-email-reveal>{label}</button>
+
+<script>
+	const encodedEmail = "bW9jLnZlZHhldHJvbkB0Y2F0bm9j";
+
+	document.querySelectorAll<HTMLButtonElement>("[data-email-reveal]").forEach((button) => {
+		button.addEventListener("click", () => {
+			const email = [...atob(encodedEmail)].reverse().join("");
+			const link = document.createElement("a");
+			link.href = `mailto:${email}`;
+			link.textContent = email;
+			link.className = button.className;
+			button.replaceWith(link);
+			link.focus();
+		});
+	});
+</script>
